@@ -23,6 +23,15 @@ mono_crash.*
 [Rr]elease/
 [Rr]eleases/
 
+# React frontend build output
+**/dist/
+*.tsbuildinfo
+
+# Local FCG SQLite database
+/src/FCG.Api/fcg.db
+/src/FCG.Api/fcg.db-shm
+/src/FCG.Api/fcg.db-wal
+
 [Dd]ebug/x64/
 [Dd]ebugPublic/x64/
 [Rr]elease/x64/

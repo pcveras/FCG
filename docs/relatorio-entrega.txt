@@ -1,0 +1,32 @@
+RELATÓRIO DE ENTREGA - TECH CHALLENGE FASE 1
+FIAP Cloud Games (FCG)
+=============================================
+
+Nome do grupo:
+  <preencher>
+
+Participantes (nome - username no Discord):
+  1. <nome completo> - <@username>
+  2. <nome completo> - <@username>
+  3. <nome completo> - <@username>
+  4. <nome completo> - <@username>
+  5. <nome completo> - <@username>
+
+Link da documentação DDD (Event Storming / Miro ou equivalente):
+  <preencher>
+  Versão no repositório: docs/event-storming.md
+
+Link do(s) repositório(s):
+  <preencher>
+
+Link do vídeo de demonstração (até 15 minutos):
+  <preencher>
+
+Resumo da entrega:
+  - API REST em .NET 8 (Minimal API), monolito, com Swagger.
+  - Cadastro de usuários com nome, e-mail validado e senha segura.
+  - Autenticação JWT com papéis User e Admin.
+  - Catálogo de jogos, biblioteca de jogos adquiridos e promoções.
+  - EF Core com SQLite e migrations.
+  - Middlewares de tratamento de erros (ProblemDetails) e logs estruturados (JSON).
+  - Testes unitários de domínio, especificações BDD (promoções e biblioteca) e testes de integração da API.
